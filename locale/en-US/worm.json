@@ -1,0 +1,98 @@
+{
+ "title": "The Worm",
+ "names": [
+  "the worm",
+  "worm",
+  "the worm game",
+  "worm game",
+  "snake game"
+ ],
+ "ways": {
+  "up": [
+   "up",
+   "north",
+   "upwards"
+  ],
+  "down": [
+   "down",
+   "south",
+   "downwards"
+  ],
+  "left": [
+   "left",
+   "west"
+  ],
+  "right": [
+   "right",
+   "east"
+  ]
+ },
+ "way": {
+  "up": "up",
+  "down": "down",
+  "left": "left",
+  "right": "right"
+ },
+ "quit": [
+  "stop playing",
+  "stop the game",
+  "i want to stop",
+  "quit the game",
+  "end the game"
+ ],
+ "restart": [
+  "start over",
+  "new game",
+  "over"
+ ],
+ "help": [
+  "help",
+  "how do i play",
+  "what do i do"
+ ],
+ "score": [
+  "score",
+  "what's my score",
+  "how many points",
+  "how many lives"
+ ],
+ "where": [
+  "where is the apple",
+  "where's the apple",
+  "apple"
+ ],
+ "faster": [
+  "faster",
+  "speed up"
+ ],
+ "slower": [
+  "slower",
+  "slow down"
+ ],
+ "say": {
+  "intro": "Welcome to The Worm! A hungry worm crawls through the garden, on and on. Say up, down, left or right to steer it to the apples - each one makes it longer, and every fifth a little quicker. Don't crawl into the fence or into yourself. You have three lives.",
+  "welcome_back": "Welcome back to The Worm.",
+  "ready": "Ready, set, go!",
+  "apple": "The apple is {where}.",
+  "steps": "{n} {way}",
+  "crash": "Ouch! Lives left: {lives}.",
+  "lost": "That was your last life. You got {points} points and ate {apples} apples.",
+  "new_best": "That's a new record!",
+  "best": "The record is {best} points.",
+  "again": "Say play The Worm to play again.",
+  "gold": "A golden apple! Be quick!",
+  "warning": "Watch out!",
+  "score": "You have {points} points and {lives} lives, and the worm is {length} long.",
+  "help": "Say up, down, left or right to steer the worm - the screen's ways. Say it a little early: the ways wait in a queue, and up left makes two turns. Ask where is the apple. You can also say faster or slower, pause, or stop playing.",
+  "bye": "Your game is saved. Say play The Worm to carry on.",
+  "faster": "Faster.",
+  "slower": "Slower.",
+  "and": "and",
+  "hud_points": "POINTS",
+  "hud_apples": "APPLES",
+  "hud_best": "BEST",
+  "hud_lives": "LIVES",
+  "hud_ready": "READY",
+  "hud_pause": "PAUSE"
+ }
+}

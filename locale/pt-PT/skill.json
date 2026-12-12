@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-worm.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-worm",
+  "package_name": "ovos-skill-worm",
+  "pip_spec": "ovos-skill-worm",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "A Minhoca",
+  "description": "Um jogo da minhoca com a voz: leva uma minhoca esfomeada até às maçãs – cima, baixo, esquerda e direita – e não batas na vedação nem nela mesma. Rasteja sem parar e fica mais comprida e mais rápida. Diz «jogar a minhoca».",
+  "examples": [
+    "jogar a minhoca",
+    "cima",
+    "esquerda",
+    "cima esquerda",
+    "onde está a maçã",
+    "quantos pontos",
+    "pausa",
+    "parar de jogar"
+  ],
+  "tags": [
+    "emkay",
+    "jogo",
+    "arcade",
+    "crianças"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-worm/main/icon.png"
+}

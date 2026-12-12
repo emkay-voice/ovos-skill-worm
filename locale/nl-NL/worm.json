@@ -1,0 +1,98 @@
+{
+ "title": "De Worm",
+ "names": [
+  "de worm",
+  "worm",
+  "het wormspel",
+  "wormspel",
+  "slangenspel"
+ ],
+ "ways": {
+  "up": [
+   "omhoog",
+   "boven",
+   "naar boven",
+   "noord"
+  ],
+  "down": [
+   "omlaag",
+   "beneden",
+   "naar beneden",
+   "zuid"
+  ],
+  "left": [
+   "links",
+   "west"
+  ],
+  "right": [
+   "rechts",
+   "oost"
+  ]
+ },
+ "way": {
+  "up": "omhoog",
+  "down": "omlaag",
+  "left": "naar links",
+  "right": "naar rechts"
+ },
+ "quit": [
+  "stop met spelen",
+  "stop het spel",
+  "ik wil stoppen",
+  "beëindig het spel"
+ ],
+ "restart": [
+  "opnieuw beginnen",
+  "nieuw spel",
+  "opnieuw"
+ ],
+ "help": [
+  "help",
+  "hoe speel ik",
+  "wat moet ik doen"
+ ],
+ "score": [
+  "punten",
+  "hoeveel punten",
+  "hoeveel levens",
+  "hoe gaat het"
+ ],
+ "where": [
+  "waar is de appel",
+  "de appel"
+ ],
+ "faster": [
+  "sneller",
+  "meer vaart"
+ ],
+ "slower": [
+  "langzamer",
+  "minder vaart"
+ ],
+ "say": {
+  "intro": "Welkom bij De Worm! Een hongerige worm kruipt door de tuin, steeds maar door. Zeg omhoog, omlaag, links of rechts om hem naar de appels te sturen – elke appel maakt hem langer, en elke vijfde een beetje sneller. Kruip niet tegen het hek of tegen jezelf. Je hebt drie levens.",
+  "welcome_back": "Welkom terug bij De Worm.",
+  "ready": "Klaar voor de start, af!",
+  "apple": "De appel is {where}.",
+  "steps": "{n} {way}",
+  "crash": "Au! Levens over: {lives}.",
+  "lost": "Dat was je laatste leven. Je hebt {points} punten en {apples} appels.",
+  "new_best": "Dat is een nieuw record!",
+  "best": "Het record is {best} punten.",
+  "again": "Zeg speel De Worm om nog eens te spelen.",
+  "gold": "Een gouden appel! Snel!",
+  "warning": "Pas op!",
+  "score": "Je hebt {points} punten en {lives} levens, en de worm is {length} lang.",
+  "help": "Zeg omhoog, omlaag, links of rechts om de worm te sturen – de richtingen van het scherm. Zeg het iets eerder: de richtingen wachten in een rij, en omhoog links zijn twee bochten. Vraag waar is de appel. Je kunt ook sneller of langzamer zeggen, pauze, of stop met spelen.",
+  "bye": "Je spel is bewaard. Zeg speel De Worm om verder te gaan.",
+  "faster": "Sneller.",
+  "slower": "Langzamer.",
+  "and": "en",
+  "hud_points": "PUNTEN",
+  "hud_apples": "APPELS",
+  "hud_best": "RECORD",
+  "hud_lives": "LEVENS",
+  "hud_ready": "KLAAR",
+  "hud_pause": "PAUZE"
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-worm.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-worm",
+  "package_name": "ovos-skill-worm",
+  "pip_spec": "ovos-skill-worm",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "El Gusano",
+  "description": "Un juego del gusano con la voz: lleva a un gusano hambriento a las manzanas – arriba, abajo, izquierda y derecha – y no te choques con la valla ni contigo mismo. Se arrastra sin parar y se hace más largo y más rápido. Di «juega al gusano».",
+  "examples": [
+    "juega al gusano",
+    "arriba",
+    "izquierda",
+    "arriba izquierda",
+    "dónde está la manzana",
+    "cuántos puntos",
+    "pausa",
+    "deja de jugar"
+  ],
+  "tags": [
+    "emkay",
+    "juego",
+    "arcade",
+    "niños"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-worm/main/icon.png"
+}

@@ -1,0 +1,99 @@
+{
+ "title": "Il Verme",
+ "names": [
+  "il verme",
+  "verme",
+  "il gioco del verme",
+  "gioco del verme",
+  "gioco del serpente"
+ ],
+ "ways": {
+  "up": [
+   "su",
+   "in alto",
+   "sopra",
+   "nord"
+  ],
+  "down": [
+   "giù",
+   "giu",
+   "in basso",
+   "sotto",
+   "sud"
+  ],
+  "left": [
+   "sinistra",
+   "ovest"
+  ],
+  "right": [
+   "destra"
+  ]
+ },
+ "way": {
+  "up": "in su",
+  "down": "in giù",
+  "left": "a sinistra",
+  "right": "a destra"
+ },
+ "quit": [
+  "smetti di giocare",
+  "ferma il gioco",
+  "voglio smettere",
+  "esci dal gioco"
+ ],
+ "restart": [
+  "ricomincia",
+  "nuova partita",
+  "da capo"
+ ],
+ "help": [
+  "aiuto",
+  "come si gioca",
+  "cosa devo fare"
+ ],
+ "score": [
+  "punti",
+  "quanti punti",
+  "quante vite",
+  "come va"
+ ],
+ "where": [
+  "dov'è la mela",
+  "dove è la mela",
+  "la mela"
+ ],
+ "faster": [
+  "più veloce",
+  "accelera"
+ ],
+ "slower": [
+  "più piano",
+  "rallenta"
+ ],
+ "say": {
+  "intro": "Benvenuto in Il Verme! Un verme affamato striscia per il giardino senza fermarsi. Di' su, giù, sinistra o destra per portarlo alle mele: ogni mela lo allunga, e ogni cinque lo rende un po' più veloce. Non sbattere contro il recinto o contro te stesso. Hai tre vite.",
+  "welcome_back": "Bentornato in Il Verme.",
+  "ready": "Pronti, partenza, via!",
+  "apple": "La mela è {where}.",
+  "steps": "{n} passi {way}",
+  "crash": "Ahi! Vite rimaste: {lives}.",
+  "lost": "Era la tua ultima vita. Hai fatto {points} punti e mangiato {apples} mele.",
+  "new_best": "È un nuovo record!",
+  "best": "Il record è {best} punti.",
+  "again": "Di' gioca al verme per giocare ancora.",
+  "gold": "Una mela d'oro! Presto!",
+  "warning": "Attento!",
+  "score": "Hai {points} punti e {lives} vite, e il verme è lungo {length}.",
+  "help": "Di' su, giù, sinistra o destra per guidare il verme: le direzioni dello schermo. Dillo un po' prima: le direzioni aspettano in coda, e su sinistra sono due svolte. Chiedi dov'è la mela. Puoi anche dire più veloce o più piano, pausa, o smetti di giocare.",
+  "bye": "La tua partita è salvata. Di' gioca al verme per continuare.",
+  "faster": "Più veloce.",
+  "slower": "Più piano.",
+  "and": "e",
+  "hud_points": "PUNTI",
+  "hud_apples": "MELE",
+  "hud_best": "RECORD",
+  "hud_lives": "VITE",
+  "hud_ready": "PRONTI",
+  "hud_pause": "PAUSA"
+ }
+}

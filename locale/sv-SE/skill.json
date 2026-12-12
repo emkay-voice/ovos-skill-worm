@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-worm.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-worm",
+  "package_name": "ovos-skill-worm",
+  "pip_spec": "ovos-skill-worm",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Masken",
+  "description": "Ett maskspel med rösten: styr en hungrig mask till äpplena – upp, ner, vänster och höger – och kryp inte in i staketet eller i dig själv. Den kryper hela tiden och blir längre och snabbare. Säg ”spela Masken”.",
+  "examples": [
+    "spela Masken",
+    "upp",
+    "vänster",
+    "upp vänster",
+    "var är äpplet",
+    "hur många poäng",
+    "paus",
+    "sluta spela"
+  ],
+  "tags": [
+    "emkay",
+    "spel",
+    "arkad",
+    "barn"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-worm/main/icon.png"
+}

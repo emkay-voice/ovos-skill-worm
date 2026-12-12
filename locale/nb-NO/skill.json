@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-worm.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-worm",
+  "package_name": "ovos-skill-worm",
+  "pip_spec": "ovos-skill-worm",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Ormen",
+  "description": "Et ormespill med stemmen: styr en sulten orm til eplene – opp, ned, venstre og høyre – og ikke kryp inn i gjerdet eller deg selv. Den kryper hele tiden og blir lengre og raskere. Si «spill Ormen».",
+  "examples": [
+    "spill Ormen",
+    "opp",
+    "venstre",
+    "opp venstre",
+    "hvor er eplet",
+    "hvor mange poeng",
+    "pause",
+    "stopp spillet"
+  ],
+  "tags": [
+    "emkay",
+    "spill",
+    "arkade",
+    "barn"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-worm/main/icon.png"
+}

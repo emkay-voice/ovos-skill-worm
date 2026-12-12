@@ -1,0 +1,95 @@
+{
+ "title": "Ormen",
+ "names": [
+  "ormen",
+  "ormespillet",
+  "ormespill",
+  "slangespillet"
+ ],
+ "ways": {
+  "up": [
+   "opp",
+   "oppover",
+   "nord"
+  ],
+  "down": [
+   "ned",
+   "nedover",
+   "sør"
+  ],
+  "left": [
+   "venstre",
+   "vest"
+  ],
+  "right": [
+   "høyre",
+   "øst"
+  ]
+ },
+ "way": {
+  "up": "opp",
+  "down": "ned",
+  "left": "til venstre",
+  "right": "til høyre"
+ },
+ "quit": [
+  "stopp spillet",
+  "slutt å spille",
+  "jeg vil stoppe",
+  "avslutt spillet"
+ ],
+ "restart": [
+  "start på nytt",
+  "på nytt",
+  "nytt spill"
+ ],
+ "help": [
+  "hjelp",
+  "hvordan spiller man",
+  "hva skal jeg gjøre"
+ ],
+ "score": [
+  "poeng",
+  "hvor mange poeng",
+  "hvor mange liv",
+  "hvordan går det"
+ ],
+ "where": [
+  "hvor er eplet",
+  "eplet"
+ ],
+ "faster": [
+  "fortere",
+  "raskere"
+ ],
+ "slower": [
+  "saktere",
+  "senk farten"
+ ],
+ "say": {
+  "intro": "Velkommen til Ormen! En sulten orm kryper rundt i hagen, hele tiden. Si opp, ned, venstre eller høyre for å styre den til eplene – hvert eple gjør den lengre, og hvert femte litt raskere. Ikke kryp inn i gjerdet eller i deg selv. Du har tre liv.",
+  "welcome_back": "Velkommen tilbake til Ormen.",
+  "ready": "Klar, ferdig, gå!",
+  "apple": "Eplet er {where}.",
+  "steps": "{n} {way}",
+  "crash": "Au! Liv igjen: {lives}.",
+  "lost": "Det var ditt siste liv. Du fikk {points} poeng og spiste {apples} epler.",
+  "new_best": "Det er ny rekord!",
+  "best": "Rekorden er {best} poeng.",
+  "again": "Si spill Ormen for å spille igjen.",
+  "gold": "Et gyllent eple! Skynd deg!",
+  "warning": "Pass på!",
+  "score": "Du har {points} poeng og {lives} liv, og ormen er {length} lang.",
+  "help": "Si opp, ned, venstre eller høyre for å styre ormen – skjermens retninger. Si det litt tidlig: retningene venter i kø, og opp venstre er to sving. Spør hvor er eplet. Du kan også si fortere eller saktere, pause eller stopp spillet.",
+  "bye": "Spillet ditt er lagret. Si spill Ormen for å fortsette.",
+  "faster": "Fortere.",
+  "slower": "Saktere.",
+  "and": "og",
+  "hud_points": "POENG",
+  "hud_apples": "EPLER",
+  "hud_best": "REKORD",
+  "hud_lives": "LIV",
+  "hud_ready": "KLAR",
+  "hud_pause": "PAUSE"
+ }
+}

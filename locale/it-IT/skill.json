@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-worm.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-worm",
+  "package_name": "ovos-skill-worm",
+  "pip_spec": "ovos-skill-worm",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Il Verme",
+  "description": "Un gioco del verme con la voce: porta un verme affamato alle mele – su, giù, sinistra e destra – e non sbattere contro il recinto o contro te stesso. Striscia senza fermarsi e diventa più lungo e più veloce. Di' «gioca al verme».",
+  "examples": [
+    "gioca al verme",
+    "su",
+    "sinistra",
+    "su sinistra",
+    "dov'è la mela",
+    "quanti punti",
+    "pausa",
+    "smetti di giocare"
+  ],
+  "tags": [
+    "emkay",
+    "gioco",
+    "arcade",
+    "bambini"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-worm/main/icon.png"
+}

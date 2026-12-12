@@ -1,0 +1,97 @@
+{
+ "title": "A Minhoca",
+ "names": [
+  "a minhoca",
+  "minhoca",
+  "o jogo da minhoca",
+  "jogo da minhoca",
+  "jogo da cobrinha"
+ ],
+ "ways": {
+  "up": [
+   "cima",
+   "sobe",
+   "norte"
+  ],
+  "down": [
+   "baixo",
+   "desce",
+   "sul"
+  ],
+  "left": [
+   "esquerda",
+   "oeste"
+  ],
+  "right": [
+   "direita",
+   "leste"
+  ]
+ },
+ "way": {
+  "up": "para cima",
+  "down": "para baixo",
+  "left": "para a esquerda",
+  "right": "para a direita"
+ },
+ "quit": [
+  "parar de jogar",
+  "para o jogo",
+  "eu quero parar",
+  "sair do jogo"
+ ],
+ "restart": [
+  "começar de novo",
+  "jogo novo",
+  "de novo"
+ ],
+ "help": [
+  "ajuda",
+  "como se joga",
+  "o que eu faço"
+ ],
+ "score": [
+  "pontos",
+  "quantos pontos",
+  "quantas vidas",
+  "como estou"
+ ],
+ "where": [
+  "onde está a maçã",
+  "cadê a maçã",
+  "a maçã"
+ ],
+ "faster": [
+  "mais rápido",
+  "acelera"
+ ],
+ "slower": [
+  "mais devagar",
+  "trava"
+ ],
+ "say": {
+  "intro": "Bem-vindo a A Minhoca! Uma minhoca faminta rasteja pelo jardim sem parar. Diga cima, baixo, esquerda ou direita para levá-la até as maçãs: cada maçã deixa ela mais comprida, e a cada cinco um pouco mais rápida. Não bata na cerca nem em você mesma. Você tem três vidas.",
+  "welcome_back": "Bem-vindo de volta a A Minhoca.",
+  "ready": "Preparar, apontar, já!",
+  "apple": "A maçã está {where}.",
+  "steps": "{n} passos {way}",
+  "crash": "Ai! Vidas restantes: {lives}.",
+  "lost": "Era sua última vida. Você fez {points} pontos e comeu {apples} maçãs.",
+  "new_best": "É um novo recorde!",
+  "best": "O recorde é {best} pontos.",
+  "again": "Diga jogar a minhoca para jogar de novo.",
+  "gold": "Uma maçã dourada! Rápido!",
+  "warning": "Cuidado!",
+  "score": "Você tem {points} pontos e {lives} vidas, e a minhoca tem {length} de comprimento.",
+  "help": "Diga cima, baixo, esquerda ou direita para guiar a minhoca: as direções da tela. Diga um pouco antes: as direções esperam na fila, e cima esquerda são duas curvas. Pergunte onde está a maçã. Você também pode dizer mais rápido ou mais devagar, pausa, ou parar de jogar.",
+  "bye": "Seu jogo está salvo. Diga jogar a minhoca para continuar.",
+  "faster": "Mais rápido.",
+  "slower": "Mais devagar.",
+  "and": "e",
+  "hud_points": "PONTOS",
+  "hud_apples": "MAÇÃS",
+  "hud_best": "RECORDE",
+  "hud_lives": "VIDAS",
+  "hud_ready": "PRONTOS",
+  "hud_pause": "PAUSA"
+ }
+}

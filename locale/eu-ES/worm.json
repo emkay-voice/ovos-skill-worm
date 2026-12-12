@@ -1,0 +1,97 @@
+{
+ "title": "Harra",
+ "names": [
+  "harra",
+  "harraren jokoa",
+  "har jokoa",
+  "sugearen jokoa"
+ ],
+ "ways": {
+  "up": [
+   "gora",
+   "goian",
+   "iparra"
+  ],
+  "down": [
+   "behera",
+   "behean",
+   "hegoa"
+  ],
+  "left": [
+   "ezkerrera",
+   "ezker",
+   "ezkerra"
+  ],
+  "right": [
+   "eskuinera",
+   "eskuin",
+   "eskuina"
+  ]
+ },
+ "way": {
+  "up": "gora",
+  "down": "behera",
+  "left": "ezkerrera",
+  "right": "eskuinera"
+ },
+ "quit": [
+  "utzi jokatzeari",
+  "gelditu jokoa",
+  "gelditu nahi dut",
+  "amaitu jokoa"
+ ],
+ "restart": [
+  "hasi berriro",
+  "joko berria",
+  "berriro"
+ ],
+ "help": [
+  "laguntza",
+  "nola jokatzen da",
+  "zer egin behar dut"
+ ],
+ "score": [
+  "puntuak",
+  "zenbat puntu",
+  "zenbat bizitza",
+  "nola noa"
+ ],
+ "where": [
+  "non dago sagarra",
+  "sagarra"
+ ],
+ "faster": [
+  "azkarrago",
+  "bizkortu"
+ ],
+ "slower": [
+  "motelago",
+  "moteldu"
+ ],
+ "say": {
+  "intro": "Ongi etorri Harrara! Har gose bat lorategian zehar dabil narrasean, gelditu gabe. Esan gora, behera, ezkerrera edo eskuinera sagarretara eramateko: sagar bakoitzak luzeago egiten du, eta bostetik behin azkarrago. Ez sartu hesian edo zure buruan. Hiru bizitza dituzu.",
+  "welcome_back": "Ongi etorri berriro Harrara.",
+  "ready": "Prest, adi, aurrera!",
+  "apple": "Sagarra hemen dago: {where}.",
+  "steps": "{n} urrats {way}",
+  "crash": "Ai! Geratzen diren bizitzak: {lives}.",
+  "lost": "Zure azken bizitza zen. {points} puntu egin dituzu eta {apples} sagar jan dituzu.",
+  "new_best": "Errekor berria da!",
+  "best": "Errekorra {best} puntu da.",
+  "again": "Esan jokatu harra berriro jokatzeko.",
+  "gold": "Urrezko sagar bat! Azkar!",
+  "warning": "Kontuz!",
+  "score": "{points} puntu eta {lives} bizitza dituzu, eta harrak {length} luzera du.",
+  "help": "Esan gora, behera, ezkerrera edo eskuinera harra gidatzeko: pantailaren norabideak. Esan lehentxeago: norabideek ilaran itxaroten dute, eta gora ezkerrera bi bira dira. Galdetu non dago sagarra. Azkarrago edo motelago, pausa edo utzi jokatzeari ere esan dezakezu.",
+  "bye": "Zure jokoa gordeta dago. Esan jokatu harra jarraitzeko.",
+  "faster": "Azkarrago.",
+  "slower": "Motelago.",
+  "and": "eta",
+  "hud_points": "PUNTUAK",
+  "hud_apples": "SAGARRAK",
+  "hud_best": "ERREKORRA",
+  "hud_lives": "BIZITZAK",
+  "hud_ready": "PREST",
+  "hud_pause": "PAUSA"
+ }
+}

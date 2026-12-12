@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-worm.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-worm",
+  "package_name": "ovos-skill-worm",
+  "pip_spec": "ovos-skill-worm",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Le Ver",
+  "description": "Un jeu du ver à la voix : guide un ver affamé vers les pommes – haut, bas, gauche et droite – et ne rampe pas dans la clôture ni dans toi-même. Il rampe sans arrêt et devient plus long et plus rapide. Dis « joue au ver ».",
+  "examples": [
+    "joue au ver",
+    "haut",
+    "gauche",
+    "haut gauche",
+    "où est la pomme",
+    "combien de points",
+    "pause",
+    "arrête de jouer"
+  ],
+  "tags": [
+    "emkay",
+    "jeu",
+    "arcade",
+    "enfants"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-worm/main/icon.png"
+}

@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-worm.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-worm",
+  "package_name": "ovos-skill-worm",
+  "pip_spec": "ovos-skill-worm",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "El Cuc",
+  "description": "Un joc del cuc amb la veu: porta un cuc afamat a les pomes – amunt, avall, esquerra i dreta – i no xoquis amb la tanca ni amb tu mateix. S'arrossega sense parar i es fa més llarg i més ràpid. Digues «juga al cuc».",
+  "examples": [
+    "juga al cuc",
+    "amunt",
+    "esquerra",
+    "amunt esquerra",
+    "on és la poma",
+    "quants punts",
+    "pausa",
+    "deixa de jugar"
+  ],
+  "tags": [
+    "emkay",
+    "joc",
+    "arcade",
+    "infants"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-worm/main/icon.png"
+}

@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-worm.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-worm",
+  "package_name": "ovos-skill-worm",
+  "pip_spec": "ovos-skill-worm",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Harra",
+  "description": "Harraren jokoa ahotsarekin: eraman har gose bat sagarretara – gora, behera, ezkerrera eta eskuinera – eta ez sartu hesian edo zure buruan. Gelditu gabe dabil, eta luzeago eta azkarrago egiten da. Esan «jokatu harra».",
+  "examples": [
+    "jokatu harra",
+    "gora",
+    "ezkerrera",
+    "gora ezkerrera",
+    "non dago sagarra",
+    "zenbat puntu",
+    "pausa",
+    "utzi jokatzeari"
+  ],
+  "tags": [
+    "emkay",
+    "jokoa",
+    "arcade",
+    "haurrak"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-worm/main/icon.png"
+}

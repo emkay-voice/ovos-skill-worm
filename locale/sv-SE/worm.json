@@ -1,0 +1,96 @@
+{
+ "title": "Masken",
+ "names": [
+  "masken",
+  "maskspelet",
+  "maskspel",
+  "ormspelet"
+ ],
+ "ways": {
+  "up": [
+   "upp",
+   "uppåt",
+   "norr"
+  ],
+  "down": [
+   "ner",
+   "ned",
+   "neråt",
+   "söder"
+  ],
+  "left": [
+   "vänster",
+   "väster"
+  ],
+  "right": [
+   "höger",
+   "öster"
+  ]
+ },
+ "way": {
+  "up": "upp",
+  "down": "ner",
+  "left": "åt vänster",
+  "right": "åt höger"
+ },
+ "quit": [
+  "sluta spela",
+  "stoppa spelet",
+  "jag vill sluta",
+  "avsluta spelet"
+ ],
+ "restart": [
+  "börja om",
+  "från början",
+  "nytt spel"
+ ],
+ "help": [
+  "hjälp",
+  "hur spelar man",
+  "vad ska jag göra"
+ ],
+ "score": [
+  "poäng",
+  "hur många poäng",
+  "hur många liv",
+  "hur går det"
+ ],
+ "where": [
+  "var är äpplet",
+  "äpplet"
+ ],
+ "faster": [
+  "snabbare",
+  "öka farten"
+ ],
+ "slower": [
+  "långsammare",
+  "sakta ner"
+ ],
+ "say": {
+  "intro": "Välkommen till Masken! En hungrig mask kryper runt i trädgården, hela tiden. Säg upp, ner, vänster eller höger för att styra den till äpplena – varje äpple gör den längre, och vart femte lite snabbare. Kryp inte in i staketet eller i dig själv. Du har tre liv.",
+  "welcome_back": "Välkommen tillbaka till Masken.",
+  "ready": "Klara, färdiga, gå!",
+  "apple": "Äpplet är {where}.",
+  "steps": "{n} {way}",
+  "crash": "Aj! Liv kvar: {lives}.",
+  "lost": "Det var ditt sista liv. Du fick {points} poäng och åt {apples} äpplen.",
+  "new_best": "Det är nytt rekord!",
+  "best": "Rekordet är {best} poäng.",
+  "again": "Säg spela Masken för att spela igen.",
+  "gold": "Ett gyllene äpple! Skynda dig!",
+  "warning": "Se upp!",
+  "score": "Du har {points} poäng och {lives} liv, och masken är {length} lång.",
+  "help": "Säg upp, ner, vänster eller höger för att styra masken – skärmens riktningar. Säg det lite tidigt: riktningarna väntar i kö, och upp vänster är två svängar. Fråga var är äpplet. Du kan också säga snabbare eller långsammare, paus eller sluta spela.",
+  "bye": "Ditt spel är sparat. Säg spela Masken för att fortsätta.",
+  "faster": "Snabbare.",
+  "slower": "Långsammare.",
+  "and": "och",
+  "hud_points": "POÄNG",
+  "hud_apples": "ÄPPLEN",
+  "hud_best": "REKORD",
+  "hud_lives": "LIV",
+  "hud_ready": "KLAR",
+  "hud_pause": "PAUS"
+ }
+}

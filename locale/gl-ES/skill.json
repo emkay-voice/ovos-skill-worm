@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-worm.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-worm",
+  "package_name": "ovos-skill-worm",
+  "pip_spec": "ovos-skill-worm",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "O Verme",
+  "description": "Un xogo do verme coa voz: leva un verme famento ás mazás – arriba, abaixo, esquerda e dereita – e non choques co valado nin contigo mesmo. Arrástrase sen parar e faise máis longo e máis rápido. Di «xoga ao verme».",
+  "examples": [
+    "xoga ao verme",
+    "arriba",
+    "esquerda",
+    "arriba esquerda",
+    "onde está a mazá",
+    "cantos puntos",
+    "pausa",
+    "deixa de xogar"
+  ],
+  "tags": [
+    "emkay",
+    "xogo",
+    "arcade",
+    "nenos"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-worm/main/icon.png"
+}

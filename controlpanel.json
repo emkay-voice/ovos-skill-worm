@@ -1,0 +1,66 @@
+{
+ "controlpanel": 1,
+ "id": "worm",
+ "title": "worm.title",
+ "group": "games",
+ "groups": [
+  {
+   "id": "games",
+   "title": {
+    "key": "nav.group.games",
+    "label": "Games"
+   },
+   "order": 7,
+   "level": "everyday"
+  }
+ ],
+ "icon": "controlpanel.svg",
+ "bus": "ovos.worm.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "worm.intro"
+  },
+  {
+   "type": "status",
+   "heading": "worm.game",
+   "query": "ovos.worm.status",
+   "refresh": 10,
+   "rows": [
+    {"text": "worm.none", "when": "!saved"},
+    {"text": "worm.playing", "when": "playing"},
+    {"label": "worm.points", "value": "{points}", "when": "saved"},
+    {"label": "worm.lives", "value": "{lives}", "when": "saved"},
+    {"label": "worm.length", "value": "{length}", "when": "saved"},
+    {"label": "worm.best", "value": "{best}", "when": "best"}
+   ],
+   "actions": [
+    {"label": "worm.play", "send": "ovos.worm.start", "done": "worm.started", "when": "!playing"},
+    {"label": "worm.reset", "send": "ovos.worm.reset", "done": "worm.was_reset", "when": "saved", "confirm": "worm.confirm_reset"},
+    {"label": "worm.stop", "send": "ovos.worm.stop", "when": "playing"}
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "worm.settings",
+   "save": {"settings": true},
+   "fields": [
+    {"name": "speed", "label": "worm.speed", "hint": "worm.speed.hint", "type": "select", "default": "normal",
+     "options": [{"value": "slow", "label": "worm.speed_slow"},
+                 {"value": "normal", "label": "worm.speed_normal"},
+                 {"value": "fast", "label": "worm.speed_fast"}]},
+    {"name": "pictures", "label": "worm.pictures", "type": "checkbox", "default": true},
+    {"name": "spoken_warnings", "label": "worm.spoken_warnings", "hint": "worm.spoken_warnings.hint",
+     "type": "checkbox", "default": false},
+    {"name": "music", "label": "worm.music", "hint": "worm.music_hint", "type": "checkbox", "default": true},
+    {"name": "music_volume", "label": "worm.music_volume", "type": "slider", "default": 20, "min": 5, "max": 100, "step": 5},
+    {"name": "listen_during_music", "label": "worm.listen_during_music", "hint": "worm.listen_during_music.hint",
+     "type": "checkbox", "default": true},
+    {"name": "layout", "label": "worm.layout", "type": "select", "default": "auto",
+     "options": [{"value": "auto", "label": "worm.layout_auto"},
+                 {"value": "portrait", "label": "worm.layout_portrait"},
+                 {"value": "landscape", "label": "worm.layout_landscape"}]}
+   ]
+  }
+ ]
+}

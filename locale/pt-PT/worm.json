@@ -1,0 +1,96 @@
+{
+ "title": "A Minhoca",
+ "names": [
+  "a minhoca",
+  "minhoca",
+  "o jogo da minhoca",
+  "jogo da minhoca",
+  "jogo da cobrinha"
+ ],
+ "ways": {
+  "up": [
+   "cima",
+   "sobe",
+   "norte"
+  ],
+  "down": [
+   "baixo",
+   "desce",
+   "sul"
+  ],
+  "left": [
+   "esquerda",
+   "oeste"
+  ],
+  "right": [
+   "direita",
+   "leste"
+  ]
+ },
+ "way": {
+  "up": "para cima",
+  "down": "para baixo",
+  "left": "para a esquerda",
+  "right": "para a direita"
+ },
+ "quit": [
+  "parar de jogar",
+  "pára o jogo",
+  "quero parar",
+  "sair do jogo"
+ ],
+ "restart": [
+  "começar de novo",
+  "jogo novo",
+  "de novo"
+ ],
+ "help": [
+  "ajuda",
+  "como se joga",
+  "o que faço"
+ ],
+ "score": [
+  "pontos",
+  "quantos pontos",
+  "quantas vidas",
+  "como vou"
+ ],
+ "where": [
+  "onde está a maçã",
+  "a maçã"
+ ],
+ "faster": [
+  "mais rápido",
+  "acelera"
+ ],
+ "slower": [
+  "mais devagar",
+  "trava"
+ ],
+ "say": {
+  "intro": "Bem-vindo a A Minhoca! Uma minhoca esfomeada rasteja pelo jardim sem parar. Diz cima, baixo, esquerda ou direita para a levar até às maçãs: cada maçã torna-a mais comprida, e a cada cinco um pouco mais rápida. Não batas na vedação nem em ti mesmo. Tens três vidas.",
+  "welcome_back": "Bem-vindo de volta a A Minhoca.",
+  "ready": "Preparar, apontar, já!",
+  "apple": "A maçã está {where}.",
+  "steps": "{n} passos {way}",
+  "crash": "Ai! Vidas que restam: {lives}.",
+  "lost": "Era a tua última vida. Fizeste {points} pontos e comeste {apples} maçãs.",
+  "new_best": "É um novo recorde!",
+  "best": "O recorde é {best} pontos.",
+  "again": "Diz jogar a minhoca para jogar outra vez.",
+  "gold": "Uma maçã dourada! Depressa!",
+  "warning": "Cuidado!",
+  "score": "Tens {points} pontos e {lives} vidas, e a minhoca tem {length} de comprimento.",
+  "help": "Diz cima, baixo, esquerda ou direita para guiar a minhoca: as direções do ecrã. Diz um pouco antes: as direções esperam na fila, e cima esquerda são duas curvas. Pergunta onde está a maçã. Também podes dizer mais rápido ou mais devagar, pausa, ou parar de jogar.",
+  "bye": "O teu jogo está guardado. Diz jogar a minhoca para continuar.",
+  "faster": "Mais rápido.",
+  "slower": "Mais devagar.",
+  "and": "e",
+  "hud_points": "PONTOS",
+  "hud_apples": "MAÇÃS",
+  "hud_best": "RECORDE",
+  "hud_lives": "VIDAS",
+  "hud_ready": "PRONTOS",
+  "hud_pause": "PAUSA"
+ }
+}

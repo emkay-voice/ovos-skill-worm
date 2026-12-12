@@ -1,0 +1,96 @@
+{
+ "title": "O Verme",
+ "names": [
+  "o verme",
+  "verme",
+  "o xogo do verme",
+  "xogo do verme",
+  "xogo da serpe"
+ ],
+ "ways": {
+  "up": [
+   "arriba",
+   "sube",
+   "norte"
+  ],
+  "down": [
+   "abaixo",
+   "baixa",
+   "sur"
+  ],
+  "left": [
+   "esquerda",
+   "oeste"
+  ],
+  "right": [
+   "dereita",
+   "leste"
+  ]
+ },
+ "way": {
+  "up": "cara arriba",
+  "down": "cara abaixo",
+  "left": "á esquerda",
+  "right": "á dereita"
+ },
+ "quit": [
+  "deixa de xogar",
+  "para o xogo",
+  "quero parar",
+  "remata o xogo"
+ ],
+ "restart": [
+  "comeza de novo",
+  "partida nova",
+  "de novo"
+ ],
+ "help": [
+  "axuda",
+  "como se xoga",
+  "que teño que facer"
+ ],
+ "score": [
+  "puntos",
+  "cantos puntos",
+  "cantas vidas",
+  "como vou"
+ ],
+ "where": [
+  "onde está a mazá",
+  "a mazá"
+ ],
+ "faster": [
+  "máis rápido",
+  "acelera"
+ ],
+ "slower": [
+  "máis amodo",
+  "frea"
+ ],
+ "say": {
+  "intro": "Benvido a O Verme! Un verme famento arrástrase polo xardín sen parar. Di arriba, abaixo, esquerda ou dereita para levalo ás mazás: cada mazá faino máis longo, e cada cinco un pouco máis rápido. Non choques co valado nin contigo mesmo. Tes tres vidas.",
+  "welcome_back": "Benvido de novo a O Verme.",
+  "ready": "Preparados, listos, xa!",
+  "apple": "A mazá está {where}.",
+  "steps": "{n} pasos {way}",
+  "crash": "Ai! Vidas que quedan: {lives}.",
+  "lost": "Era a túa última vida. Fixeches {points} puntos e comiches {apples} mazás.",
+  "new_best": "É un novo récord!",
+  "best": "O récord é de {best} puntos.",
+  "again": "Di xoga ao verme para xogar outra vez.",
+  "gold": "Unha mazá dourada! Rápido!",
+  "warning": "Coidado!",
+  "score": "Tes {points} puntos e {lives} vidas, e o verme mide {length}.",
+  "help": "Di arriba, abaixo, esquerda ou dereita para guiar o verme: as direccións da pantalla. Dio un pouco antes: as direccións agardan na cola, e arriba esquerda son dous xiros. Pregunta onde está a mazá. Tamén podes dicir máis rápido ou máis amodo, pausa, ou deixa de xogar.",
+  "bye": "A túa partida está gardada. Di xoga ao verme para continuar.",
+  "faster": "Máis rápido.",
+  "slower": "Máis amodo.",
+  "and": "e",
+  "hud_points": "PUNTOS",
+  "hud_apples": "MAZÁS",
+  "hud_best": "RÉCORD",
+  "hud_lives": "VIDAS",
+  "hud_ready": "LISTOS",
+  "hud_pause": "PAUSA"
+ }
+}

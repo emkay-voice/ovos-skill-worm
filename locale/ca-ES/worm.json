@@ -1,0 +1,97 @@
+{
+ "title": "El Cuc",
+ "names": [
+  "el cuc",
+  "cuc",
+  "el joc del cuc",
+  "joc del cuc",
+  "joc de la serp"
+ ],
+ "ways": {
+  "up": [
+   "amunt",
+   "dalt",
+   "puja",
+   "nord"
+  ],
+  "down": [
+   "avall",
+   "baix",
+   "baixa",
+   "sud"
+  ],
+  "left": [
+   "esquerra",
+   "oest"
+  ],
+  "right": [
+   "dreta"
+  ]
+ },
+ "way": {
+  "up": "amunt",
+  "down": "avall",
+  "left": "a l'esquerra",
+  "right": "a la dreta"
+ },
+ "quit": [
+  "deixa de jugar",
+  "atura el joc",
+  "vull parar",
+  "acaba el joc"
+ ],
+ "restart": [
+  "torna a començar",
+  "partida nova",
+  "des del principi"
+ ],
+ "help": [
+  "ajuda",
+  "com es juga",
+  "què he de fer"
+ ],
+ "score": [
+  "punts",
+  "quants punts",
+  "quantes vides",
+  "com vaig"
+ ],
+ "where": [
+  "on és la poma",
+  "la poma"
+ ],
+ "faster": [
+  "més ràpid",
+  "accelera"
+ ],
+ "slower": [
+  "més a poc a poc",
+  "frena"
+ ],
+ "say": {
+  "intro": "Benvingut a El Cuc! Un cuc afamat s'arrossega pel jardí sense parar. Digues amunt, avall, esquerra o dreta per portar-lo a les pomes: cada poma el fa més llarg, i cada cinc una mica més ràpid. No xoquis amb la tanca ni amb tu mateix. Tens tres vides.",
+  "welcome_back": "Benvingut de nou a El Cuc.",
+  "ready": "Preparats, llestos, ja!",
+  "apple": "La poma és {where}.",
+  "steps": "{n} passos {way}",
+  "crash": "Ai! Vides que queden: {lives}.",
+  "lost": "Era la teva última vida. Has fet {points} punts i t'has menjat {apples} pomes.",
+  "new_best": "És un nou rècord!",
+  "best": "El rècord és de {best} punts.",
+  "again": "Digues juga al cuc per tornar a jugar.",
+  "gold": "Una poma daurada! Afanya't!",
+  "warning": "Compte!",
+  "score": "Tens {points} punts i {lives} vides, i el cuc fa {length} de llarg.",
+  "help": "Digues amunt, avall, esquerra o dreta per guiar el cuc: les direccions de la pantalla. Digues-ho una mica abans: les direccions esperen en cua, i amunt esquerra són dos girs. Pregunta on és la poma. També pots dir més ràpid o més a poc a poc, pausa, o deixa de jugar.",
+  "bye": "La teva partida està desada. Digues juga al cuc per continuar.",
+  "faster": "Més ràpid.",
+  "slower": "Més a poc a poc.",
+  "and": "i",
+  "hud_points": "PUNTS",
+  "hud_apples": "POMES",
+  "hud_best": "RÈCORD",
+  "hud_lives": "VIDES",
+  "hud_ready": "LLESTOS",
+  "hud_pause": "PAUSA"
+ }
+}

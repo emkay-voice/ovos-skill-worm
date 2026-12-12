@@ -1,0 +1,97 @@
+{
+ "title": "Der Wurm",
+ "names": [
+  "der wurm",
+  "wurm",
+  "das wurmspiel",
+  "wurmspiel",
+  "schlangenspiel"
+ ],
+ "ways": {
+  "up": [
+   "oben",
+   "hoch",
+   "rauf",
+   "norden"
+  ],
+  "down": [
+   "unten",
+   "runter",
+   "süden"
+  ],
+  "left": [
+   "links",
+   "westen"
+  ],
+  "right": [
+   "rechts",
+   "osten"
+  ]
+ },
+ "way": {
+  "up": "nach oben",
+  "down": "nach unten",
+  "left": "nach links",
+  "right": "nach rechts"
+ },
+ "quit": [
+  "hör auf zu spielen",
+  "spiel beenden",
+  "ich will aufhören",
+  "beende das spiel"
+ ],
+ "restart": [
+  "von vorne",
+  "neues spiel",
+  "neu"
+ ],
+ "help": [
+  "hilfe",
+  "wie spielt man",
+  "was soll ich tun"
+ ],
+ "score": [
+  "punkte",
+  "wie viele punkte",
+  "wie viele leben",
+  "wie läuft es"
+ ],
+ "where": [
+  "wo ist der apfel",
+  "der apfel"
+ ],
+ "faster": [
+  "schneller",
+  "mehr tempo"
+ ],
+ "slower": [
+  "langsamer",
+  "weniger tempo"
+ ],
+ "say": {
+  "intro": "Willkommen bei Der Wurm! Ein hungriger Wurm kriecht durch den Garten, immer weiter. Sag oben, unten, links oder rechts, um ihn zu den Äpfeln zu lenken – jeder Apfel macht ihn länger, und jeder fünfte etwas schneller. Kriech nicht in den Zaun oder in dich selbst. Du hast drei Leben.",
+  "welcome_back": "Willkommen zurück bei Der Wurm.",
+  "ready": "Auf die Plätze, fertig, los!",
+  "apple": "Der Apfel ist {where}.",
+  "steps": "{n} {way}",
+  "crash": "Autsch! Übrige Leben: {lives}.",
+  "lost": "Das war dein letztes Leben. Du hast {points} Punkte und {apples} Äpfel.",
+  "new_best": "Das ist ein neuer Rekord!",
+  "best": "Der Rekord sind {best} Punkte.",
+  "again": "Sag spiel Der Wurm, um noch mal zu spielen.",
+  "gold": "Ein goldener Apfel! Schnell!",
+  "warning": "Pass auf!",
+  "score": "Du hast {points} Punkte und {lives} Leben, und der Wurm ist {length} lang.",
+  "help": "Sag oben, unten, links oder rechts, um den Wurm zu lenken – die Richtungen auf dem Bildschirm. Sag es etwas früher: die Richtungen warten in einer Reihe, und oben links sind zwei Kurven. Frag wo ist der Apfel. Du kannst auch schneller oder langsamer sagen, Pause, oder hör auf zu spielen.",
+  "bye": "Dein Spiel ist gespeichert. Sag spiel Der Wurm, um weiterzuspielen.",
+  "faster": "Schneller.",
+  "slower": "Langsamer.",
+  "and": "und",
+  "hud_points": "PUNKTE",
+  "hud_apples": "ÄPFEL",
+  "hud_best": "REKORD",
+  "hud_lives": "LEBEN",
+  "hud_ready": "BEREIT",
+  "hud_pause": "PAUSE"
+ }
+}

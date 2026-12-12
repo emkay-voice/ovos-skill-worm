@@ -1,0 +1,96 @@
+{
+ "title": "Le Ver",
+ "names": [
+  "le ver",
+  "le jeu du ver",
+  "jeu du ver",
+  "jeu du serpent"
+ ],
+ "ways": {
+  "up": [
+   "haut",
+   "en haut",
+   "monte",
+   "nord"
+  ],
+  "down": [
+   "bas",
+   "en bas",
+   "descends",
+   "sud"
+  ],
+  "left": [
+   "gauche",
+   "ouest"
+  ],
+  "right": [
+   "droite"
+  ]
+ },
+ "way": {
+  "up": "vers le haut",
+  "down": "vers le bas",
+  "left": "à gauche",
+  "right": "à droite"
+ },
+ "quit": [
+  "arrête de jouer",
+  "arrête le jeu",
+  "je veux arrêter",
+  "quitte le jeu"
+ ],
+ "restart": [
+  "recommence",
+  "nouvelle partie",
+  "depuis le début"
+ ],
+ "help": [
+  "aide",
+  "comment on joue",
+  "qu'est ce que je dois faire"
+ ],
+ "score": [
+  "points",
+  "combien de points",
+  "combien de vies",
+  "le score"
+ ],
+ "where": [
+  "où est la pomme",
+  "la pomme"
+ ],
+ "faster": [
+  "plus vite",
+  "accélère"
+ ],
+ "slower": [
+  "moins vite",
+  "ralentis"
+ ],
+ "say": {
+  "intro": "Bienvenue dans Le Ver ! Un ver affamé rampe dans le jardin, sans s'arrêter. Dis haut, bas, gauche ou droite pour le guider vers les pommes – chaque pomme le rend plus long, et toutes les cinq un peu plus rapide. Ne rampe pas dans la clôture ni dans toi-même. Tu as trois vies.",
+  "welcome_back": "Bon retour dans Le Ver.",
+  "ready": "À vos marques, prêts, partez !",
+  "apple": "La pomme est {where}.",
+  "steps": "{n} cases {way}",
+  "crash": "Aïe ! Vies restantes : {lives}.",
+  "lost": "C'était ta dernière vie. Tu as {points} points et tu as mangé {apples} pommes.",
+  "new_best": "C'est un nouveau record !",
+  "best": "Le record est de {best} points.",
+  "again": "Dis joue au ver pour rejouer.",
+  "gold": "Une pomme dorée ! Vite !",
+  "warning": "Attention !",
+  "score": "Tu as {points} points et {lives} vies, et le ver mesure {length}.",
+  "help": "Dis haut, bas, gauche ou droite pour guider le ver – les directions de l'écran. Dis-le un peu en avance : les directions attendent dans une file, et haut gauche fait deux virages. Demande où est la pomme. Tu peux aussi dire plus vite ou moins vite, pause, ou arrête de jouer.",
+  "bye": "Ta partie est enregistrée. Dis joue au ver pour continuer.",
+  "faster": "Plus vite.",
+  "slower": "Moins vite.",
+  "and": "et",
+  "hud_points": "POINTS",
+  "hud_apples": "POMMES",
+  "hud_best": "RECORD",
+  "hud_lives": "VIES",
+  "hud_ready": "PRÊT",
+  "hud_pause": "PAUSE"
+ }
+}

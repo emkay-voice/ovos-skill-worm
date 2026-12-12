@@ -1,0 +1,95 @@
+{
+ "title": "El Gusano",
+ "names": [
+  "el gusano",
+  "gusano",
+  "el juego del gusano",
+  "juego del gusano",
+  "juego de la serpiente"
+ ],
+ "ways": {
+  "up": [
+   "arriba",
+   "sube",
+   "norte"
+  ],
+  "down": [
+   "abajo",
+   "baja",
+   "sur"
+  ],
+  "left": [
+   "izquierda",
+   "oeste"
+  ],
+  "right": [
+   "derecha"
+  ]
+ },
+ "way": {
+  "up": "hacia arriba",
+  "down": "hacia abajo",
+  "left": "a la izquierda",
+  "right": "a la derecha"
+ },
+ "quit": [
+  "deja de jugar",
+  "para el juego",
+  "quiero parar",
+  "termina el juego"
+ ],
+ "restart": [
+  "empieza de nuevo",
+  "nueva partida",
+  "de nuevo"
+ ],
+ "help": [
+  "ayuda",
+  "cómo se juega",
+  "qué tengo que hacer"
+ ],
+ "score": [
+  "puntos",
+  "cuántos puntos",
+  "cuántas vidas",
+  "cómo voy"
+ ],
+ "where": [
+  "dónde está la manzana",
+  "la manzana"
+ ],
+ "faster": [
+  "más rápido",
+  "acelera"
+ ],
+ "slower": [
+  "más despacio",
+  "frena"
+ ],
+ "say": {
+  "intro": "¡Bienvenido a El Gusano! Un gusano hambriento se arrastra por el jardín sin parar. Di arriba, abajo, izquierda o derecha para llevarlo a las manzanas: cada manzana lo hace más largo, y cada cinco un poco más rápido. No te choques con la valla ni contigo mismo. Tienes tres vidas.",
+  "welcome_back": "Bienvenido de nuevo a El Gusano.",
+  "ready": "¡Preparados, listos, ya!",
+  "apple": "La manzana está {where}.",
+  "steps": "{n} pasos {way}",
+  "crash": "¡Ay! Vidas que quedan: {lives}.",
+  "lost": "Era tu última vida. Has hecho {points} puntos y te has comido {apples} manzanas.",
+  "new_best": "¡Es un nuevo récord!",
+  "best": "El récord es de {best} puntos.",
+  "again": "Di juega al gusano para volver a jugar.",
+  "gold": "¡Una manzana dorada! ¡Rápido!",
+  "warning": "¡Cuidado!",
+  "score": "Tienes {points} puntos y {lives} vidas, y el gusano mide {length}.",
+  "help": "Di arriba, abajo, izquierda o derecha para guiar al gusano: las direcciones de la pantalla. Dilo un poco antes: las direcciones esperan en cola, y arriba izquierda son dos giros. Pregunta dónde está la manzana. También puedes decir más rápido o más despacio, pausa, o deja de jugar.",
+  "bye": "Tu partida está guardada. Di juega al gusano para seguir.",
+  "faster": "Más rápido.",
+  "slower": "Más despacio.",
+  "and": "y",
+  "hud_points": "PUNTOS",
+  "hud_apples": "MANZANAS",
+  "hud_best": "RÉCORD",
+  "hud_lives": "VIDAS",
+  "hud_ready": "LISTOS",
+  "hud_pause": "PAUSA"
+ }
+}

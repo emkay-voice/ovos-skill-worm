@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-worm.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-worm",
+  "package_name": "ovos-skill-worm",
+  "pip_spec": "ovos-skill-worm",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Der Wurm",
+  "description": "Ein Wurmspiel mit der Stimme: lenk einen hungrigen Wurm zu den Äpfeln – oben, unten, links und rechts – und kriech nicht in den Zaun oder in dich selbst. Er kriecht die ganze Zeit und wird länger und schneller. Sag „spiel Der Wurm“.",
+  "examples": [
+    "spiel Der Wurm",
+    "oben",
+    "links",
+    "oben links",
+    "wo ist der Apfel",
+    "wie viele Punkte",
+    "Pause",
+    "hör auf zu spielen"
+  ],
+  "tags": [
+    "emkay",
+    "spiel",
+    "arcade",
+    "kinder"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-worm/main/icon.png"
+}

@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-worm.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-worm",
+  "package_name": "ovos-skill-worm",
+  "pip_spec": "ovos-skill-worm",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "De Worm",
+  "description": "Een wormspel met je stem: stuur een hongerige worm naar de appels – omhoog, omlaag, links en rechts – en kruip niet tegen het hek of tegen jezelf. Hij kruipt steeds door en wordt langer en sneller. Zeg \"speel De Worm\".",
+  "examples": [
+    "speel De Worm",
+    "omhoog",
+    "links",
+    "omhoog links",
+    "waar is de appel",
+    "hoeveel punten",
+    "pauze",
+    "stop met spelen"
+  ],
+  "tags": [
+    "emkay",
+    "spel",
+    "arcade",
+    "kinderen"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-worm/main/icon.png"
+}

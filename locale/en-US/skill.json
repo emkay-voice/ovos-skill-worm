@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-worm.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-worm",
+  "package_name": "ovos-skill-worm",
+  "pip_spec": "ovos-skill-worm",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "The Worm",
+  "description": "A worm game by voice: steer a hungry worm to the apples - up, down, left and right - and don't crawl into the fence or yourself. It keeps on crawling, and grows longer and quicker. Say \"play The Worm\".",
+  "examples": [
+    "play The Worm",
+    "up",
+    "left",
+    "up left",
+    "where is the apple",
+    "what's my score",
+    "pause",
+    "stop playing"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "arcade",
+    "kids"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-worm/main/icon.png"
+}

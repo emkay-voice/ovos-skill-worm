@@ -1,0 +1,95 @@
+{
+ "title": "Ormen",
+ "names": [
+  "ormen",
+  "ormespillet",
+  "ormespil",
+  "slangespillet"
+ ],
+ "ways": {
+  "up": [
+   "op",
+   "opad",
+   "nord"
+  ],
+  "down": [
+   "ned",
+   "nedad",
+   "syd"
+  ],
+  "left": [
+   "venstre",
+   "vest"
+  ],
+  "right": [
+   "højre",
+   "øst"
+  ]
+ },
+ "way": {
+  "up": "op",
+  "down": "ned",
+  "left": "til venstre",
+  "right": "til højre"
+ },
+ "quit": [
+  "stop spillet",
+  "stop med at spille",
+  "jeg vil stoppe",
+  "afslut spillet"
+ ],
+ "restart": [
+  "start forfra",
+  "forfra",
+  "nyt spil"
+ ],
+ "help": [
+  "hjælp",
+  "hvordan spiller man",
+  "hvad skal jeg gøre"
+ ],
+ "score": [
+  "point",
+  "hvor mange point",
+  "hvor mange liv",
+  "hvordan går det"
+ ],
+ "where": [
+  "hvor er æblet",
+  "æblet"
+ ],
+ "faster": [
+  "hurtigere",
+  "skru op for farten"
+ ],
+ "slower": [
+  "langsommere",
+  "sænk farten"
+ ],
+ "say": {
+  "intro": "Velkommen til Ormen! En sulten orm kravler rundt i haven, hele tiden. Sig op, ned, venstre eller højre for at styre den hen til æblerne – hvert æble gør den længere, og hvert femte lidt hurtigere. Kravl ikke ind i hegnet eller i dig selv. Du har tre liv.",
+  "welcome_back": "Velkommen tilbage til Ormen.",
+  "ready": "Klar, parat, start!",
+  "apple": "Æblet er {where}.",
+  "steps": "{n} {way}",
+  "crash": "Av! Liv tilbage: {lives}.",
+  "lost": "Det var dit sidste liv. Du fik {points} point og spiste {apples} æbler.",
+  "new_best": "Det er ny rekord!",
+  "best": "Rekorden er {best} point.",
+  "again": "Sig spil Ormen for at spille igen.",
+  "gold": "Et gyldent æble! Skynd dig!",
+  "warning": "Pas på!",
+  "score": "Du har {points} point og {lives} liv, og ormen er {length} lang.",
+  "help": "Sig op, ned, venstre eller højre for at styre ormen – skærmens retninger. Sig det lidt før: retningerne venter i kø, og op venstre er to drej. Spørg hvor er æblet. Du kan også sige hurtigere eller langsommere, pause eller stop spillet.",
+  "bye": "Dit spil er gemt. Sig spil Ormen for at fortsætte.",
+  "faster": "Hurtigere.",
+  "slower": "Langsommere.",
+  "and": "og",
+  "hud_points": "POINT",
+  "hud_apples": "ÆBLER",
+  "hud_best": "REKORD",
+  "hud_lives": "LIV",
+  "hud_ready": "KLAR",
+  "hud_pause": "PAUSE"
+ }
+}
