@@ -16,7 +16,7 @@ any OpenVoiceOS.
 "up"  "down"  "left"  "right"     "up left"   (two turns in a row)
 "where is the apple?"             "what's my score?"
 "faster"  "slower"                "pause" ... "ready"
-"help"                            "stop playing"
+"help"   "show the rules"          "stop playing"
 
 "spil Ormen", "op", "ned", "venstre", "højre", "hvor er æblet", "pause", "stop spillet"   (Danish)
 ```

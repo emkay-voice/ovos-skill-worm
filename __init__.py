@@ -40,6 +40,7 @@ from ovos_workshop.skills.converse import ConversationalSkill
 
 from .engine import Game, new_game, normalize
 from .picture import compose, data_url
+from .rules import rules_url
 
 ICON = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-worm/main/icon.png"
 DEFAULTS = {"music": True, "music_volume": 20, "pictures": True, "layout": "auto",
@@ -357,6 +358,9 @@ class WormSkill(PatientListening, ConversationalSkill, OVOSCommonPlaybackSkill):
             self._forget_save()
             threading.Thread(target=self.start, kwargs={"fresh": True}, daemon=True).start()
             return
+        if self._match(utterance, "rules_q"):        # a break while the rules are shown and read
+            self._show_rules()
+            return
         if self._match(utterance, "help"):
             self._show_pause()
             self._speak(self._say("help"))
@@ -376,6 +380,24 @@ class WormSkill(PatientListening, ConversationalSkill, OVOSCommonPlaybackSkill):
             self._quicker = min(1.6, self._quicker / 0.85)
             self._speak(self._say("slower"), wait=False)
             return
+
+    def _show_rules(self):
+        """The rules on the screen as a page of their own, and read aloud, like
+        the board games' - the game holds still meanwhile and waits for
+        "ready", then the field comes back."""
+        self._held = True
+        words = self._words()
+        rules = words.get("rules_page", [])
+        if self._setting("pictures"):
+            self.gui["image"] = rules_url(words["title"], rules, self._portrait(), "#0b1f12")
+            self.gui["title"] = words["title"]
+            self.gui["caption"] = ""
+            self.gui["fill"] = "PreserveAspectFit"
+            self.gui["background_color"] = "#0b1f12"
+            self.gui.show_page("SYSTEM_ImageFrame", override_idle=True)
+            self._shown = False
+        self._speak(" ".join(rules))
+        self.take_break()
 
     def _show_pause(self):
         self._overlay = self._words()["say"]["hud_pause"]

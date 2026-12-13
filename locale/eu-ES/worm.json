@@ -93,5 +93,17 @@
   "hud_lives": "BIZITZAK",
   "hud_ready": "PREST",
   "hud_pause": "PAUSA"
- }
+ },
+ "rules_q": [
+  "erakutsi arauak",
+  "zeintzuk dira arauak",
+  "arauak"
+ ],
+ "rules_page": [
+  "Gidatu har gosetia lorategian zehar sagarretaraino: gora, behera, ezkerrera edo eskuinera, pantailaren norabideak.",
+  "Sagar bakoitzak harra luzeagoa egiten du, eta bostetik behin pixka bat azkarragoa.",
+  "Hesiaren kontra edo zure buruaren kontra arrastatzen bazara, bizitza bat galtzen duzu. Hiru bizitza dituzu.",
+  "Esan norabidea lehentxeago: norabideek ilaran itxaroten dute, eta gora ezkerrera bi bira dira.",
+  "Galdetu non dago sagarra. Esan azkarrago, motelago edo pausa nahi duzunean."
+ ]
 }

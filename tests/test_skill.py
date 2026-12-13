@@ -111,3 +111,14 @@ def test_the_control_panel_page(skill):
     skill.bus.emit(Message("ovos.worm.reset", {}))
     skill.bus.emit(Message("ovos.worm.status", {}))
     assert answers[-1]["saved"] is False
+
+
+def test_show_the_rules(skill):
+    """Like the board games: the rules as a page of their own, read aloud - the worm holds still until "ready"."""
+    skill.handle_play(say("play the worm"))
+    image = skill.gui["image"]
+    heard(skill, "show the rules")
+    assert skill.paused and skill.gui["image"] != image
+    assert any(text.startswith("Steer the hungry worm") for text in skill.said)
+    heard(skill, "ready")
+    assert not skill.paused

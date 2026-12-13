@@ -91,5 +91,18 @@
   "hud_lives": "VIDAS",
   "hud_ready": "LISTOS",
   "hud_pause": "PAUSA"
- }
+ },
+ "rules_q": [
+  "enseña las reglas",
+  "cuáles son las reglas",
+  "las reglas",
+  "reglas"
+ ],
+ "rules_page": [
+  "Guía al gusano hambriento por el jardín hasta las manzanas: arriba, abajo, izquierda o derecha, las direcciones de la pantalla.",
+  "Cada manzana hace más largo al gusano, y cada quinta, un poco más rápido.",
+  "Si te arrastras contra la valla o contra ti mismo, pierdes una vida. Tienes tres vidas.",
+  "Di la dirección un poco antes: las direcciones esperan en cola, y arriba izquierda son dos giros.",
+  "Pregunta dónde está la manzana. Di más rápido, más despacio o pausa cuando quieras."
+ ]
 }

@@ -93,5 +93,18 @@
   "hud_lives": "LEBEN",
   "hud_ready": "BEREIT",
   "hud_pause": "PAUSE"
- }
+ },
+ "rules_q": [
+  "zeig die regeln",
+  "was sind die regeln",
+  "die regeln",
+  "regeln"
+ ],
+ "rules_page": [
+  "Lenke den hungrigen Wurm durch den Garten zu den Äpfeln: oben, unten, links oder rechts – die Richtungen auf dem Bildschirm.",
+  "Jeder Apfel macht den Wurm länger, und jeder fünfte ein bisschen schneller.",
+  "Kriechst du in den Zaun oder in dich selbst, verlierst du ein Leben. Du hast drei Leben.",
+  "Sag die Richtung etwas früher: die Richtungen warten in einer Reihe, und oben links sind zwei Kurven.",
+  "Frag wo ist der Apfel. Sag schneller, langsamer oder Pause, wann immer du willst."
+ ]
 }

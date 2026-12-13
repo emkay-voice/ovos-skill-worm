@@ -92,5 +92,18 @@
   "hud_lives": "VIDAS",
   "hud_ready": "LISTOS",
   "hud_pause": "PAUSA"
- }
+ },
+ "rules_q": [
+  "amosa as regras",
+  "cales son as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_page": [
+  "Guía o verme famento polo xardín ata as mazás: arriba, abaixo, esquerda ou dereita, as direccións da pantalla.",
+  "Cada mazá fai o verme máis longo, e cada quinta, un pouco máis rápido.",
+  "Se te arrastras contra o valado ou contra ti mesmo, perdes unha vida. Tes tres vidas.",
+  "Di a dirección un pouco antes: as direccións agardan na cola, e arriba esquerda son dous xiros.",
+  "Pregunta onde está a mazá. Di máis rápido, máis amodo ou pausa cando queiras."
+ ]
 }

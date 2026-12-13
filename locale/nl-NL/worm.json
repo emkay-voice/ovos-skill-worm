@@ -94,5 +94,18 @@
   "hud_lives": "LEVENS",
   "hud_ready": "KLAAR",
   "hud_pause": "PAUZE"
- }
+ },
+ "rules_q": [
+  "laat de regels zien",
+  "wat zijn de regels",
+  "de regels",
+  "regels"
+ ],
+ "rules_page": [
+  "Stuur de hongerige worm door de tuin naar de appels: omhoog, omlaag, links of rechts – de richtingen van het scherm.",
+  "Elke appel maakt de worm langer, en elke vijfde een beetje sneller.",
+  "Kruip je tegen het hek of tegen jezelf, dan verlies je een leven. Je hebt drie levens.",
+  "Zeg de richting iets eerder: de richtingen wachten in een rij, en omhoog links zijn twee bochten.",
+  "Vraag waar is de appel. Zeg sneller, langzamer of pauze wanneer je wilt."
+ ]
 }

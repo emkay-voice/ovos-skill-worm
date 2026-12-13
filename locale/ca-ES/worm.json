@@ -93,5 +93,18 @@
   "hud_lives": "VIDES",
   "hud_ready": "LLESTOS",
   "hud_pause": "PAUSA"
- }
+ },
+ "rules_q": [
+  "mostra les regles",
+  "quines són les regles",
+  "les regles",
+  "regles"
+ ],
+ "rules_page": [
+  "Guia el cuc afamat pel jardí fins a les pomes: amunt, avall, esquerra o dreta, les direccions de la pantalla.",
+  "Cada poma fa el cuc més llarg, i cada cinquena, una mica més ràpid.",
+  "Si t'arrossegues contra la tanca o contra tu mateix, perds una vida. Tens tres vides.",
+  "Digues la direcció una mica abans: les direccions esperen en cua, i amunt esquerra són dos girs.",
+  "Pregunta on és la poma. Digues més ràpid, més a poc a poc o pausa quan vulguis."
+ ]
 }

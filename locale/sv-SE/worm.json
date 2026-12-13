@@ -92,5 +92,18 @@
   "hud_lives": "LIV",
   "hud_ready": "KLAR",
   "hud_pause": "PAUS"
- }
+ },
+ "rules_q": [
+  "visa reglerna",
+  "vad är reglerna",
+  "reglerna",
+  "regler"
+ ],
+ "rules_page": [
+  "Styr den hungriga masken genom trädgården till äpplena: upp, ner, vänster eller höger – skärmens riktningar.",
+  "Varje äpple gör masken längre, och vart femte lite snabbare.",
+  "Kryper du in i staketet eller in i dig själv förlorar du ett liv. Du har tre liv.",
+  "Säg riktningen lite tidigt: riktningarna väntar i kö, och upp vänster är två svängar.",
+  "Fråga var är äpplet. Säg snabbare, långsammare eller paus när du vill."
+ ]
 }

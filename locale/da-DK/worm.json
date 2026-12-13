@@ -91,5 +91,18 @@
   "hud_lives": "LIV",
   "hud_ready": "KLAR",
   "hud_pause": "PAUSE"
- }
+ },
+ "rules_q": [
+  "vis reglerne",
+  "hvad er reglerne",
+  "reglerne",
+  "regler"
+ ],
+ "rules_page": [
+  "Styr den sultne orm gennem haven hen til æblerne: op, ned, venstre eller højre – skærmens retninger.",
+  "Hvert æble gør ormen længere, og hvert femte lidt hurtigere.",
+  "Kravler du ind i hegnet eller ind i dig selv, mister du et liv. Du har tre liv.",
+  "Sig retningen lidt før: retningerne venter i kø, og op venstre er to drej.",
+  "Spørg hvor er æblet. Sig hurtigere, langsommere eller pause, når du vil."
+ ]
 }

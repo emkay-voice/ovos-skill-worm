@@ -95,5 +95,18 @@
   "hud_lives": "VITE",
   "hud_ready": "PRONTI",
   "hud_pause": "PAUSA"
- }
+ },
+ "rules_q": [
+  "mostra le regole",
+  "quali sono le regole",
+  "le regole",
+  "regole"
+ ],
+ "rules_page": [
+  "Guida il verme affamato nel giardino fino alle mele: su, giù, sinistra o destra, le direzioni dello schermo.",
+  "Ogni mela allunga il verme, e ogni quinta lo rende un po' più veloce.",
+  "Se strisci contro il recinto o contro te stesso, perdi una vita. Hai tre vite.",
+  "Di' la direzione un po' prima: le direzioni aspettano in coda, e su sinistra sono due svolte.",
+  "Chiedi dov'è la mela. Di' più veloce, più piano o pausa quando vuoi."
+ ]
 }

@@ -92,5 +92,18 @@
   "hud_lives": "VIES",
   "hud_ready": "PRÊT",
   "hud_pause": "PAUSE"
- }
+ },
+ "rules_q": [
+  "montre les règles",
+  "quelles sont les règles",
+  "les règles",
+  "règles"
+ ],
+ "rules_page": [
+  "Guide le ver affamé dans le jardin jusqu'aux pommes : haut, bas, gauche ou droite – les directions de l'écran.",
+  "Chaque pomme allonge le ver, et toutes les cinq pommes il va un peu plus vite.",
+  "Si tu rampes dans la clôture ou dans toi-même, tu perds une vie. Tu as trois vies.",
+  "Dis la direction un peu en avance : les directions attendent dans une file, et haut gauche fait deux virages.",
+  "Demande où est la pomme. Dis plus vite, moins vite ou pause quand tu veux."
+ ]
 }

@@ -92,5 +92,18 @@
   "hud_lives": "VIDAS",
   "hud_ready": "PRONTOS",
   "hud_pause": "PAUSA"
- }
+ },
+ "rules_q": [
+  "mostra as regras",
+  "quais são as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_page": [
+  "Guia a minhoca esfomeada pelo jardim até às maçãs: cima, baixo, esquerda ou direita, as direções do ecrã.",
+  "Cada maçã torna a minhoca mais comprida, e cada quinta um pouco mais rápida.",
+  "Se rastejares contra a vedação ou contra ti própria, perdes uma vida. Tens três vidas.",
+  "Diz a direção um pouco antes: as direções esperam na fila, e cima esquerda são duas curvas.",
+  "Pergunta onde está a maçã. Diz mais rápido, mais devagar ou pausa quando quiseres."
+ ]
 }

@@ -91,5 +91,18 @@
   "hud_lives": "LIV",
   "hud_ready": "KLAR",
   "hud_pause": "PAUSE"
- }
+ },
+ "rules_q": [
+  "vis reglene",
+  "hva er reglene",
+  "reglene",
+  "regler"
+ ],
+ "rules_page": [
+  "Styr den sultne ormen gjennom hagen til eplene: opp, ned, venstre eller høyre – skjermens retninger.",
+  "Hvert eple gjør ormen lengre, og hvert femte litt raskere.",
+  "Kryper du inn i gjerdet eller inn i deg selv, mister du et liv. Du har tre liv.",
+  "Si retningen litt tidlig: retningene venter i kø, og opp venstre er to sving.",
+  "Spør hvor er eplet. Si fortere, saktere eller pause når du vil."
+ ]
 }
