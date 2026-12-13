@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-worm"
-version = "0.1.0a1"
+version = "0.1.0"
 description = "The Worm: a worm game by voice - steer a hungry worm to the apples, up, down, left and right. It keeps on crawling. With pictures and music. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}
