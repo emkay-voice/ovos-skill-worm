@@ -66,15 +66,33 @@ never turned down while the game speaks.
 ## Settings
 
 In the control panel (*The Worm*, under Games): the game on now or the saved one, the record,
-play on the device, start over, stop – and:
+play on the device, start over, stop, and change the settings below.
 
-- **Speed** – slow, **normal** or fast.
-- **Show pictures** – on. **Say where the apple is, and when the fence is near** – off (for a
-  device without a screen).
-- **Music from the jam band** – on, at **20 %**.
-- **Music while you play** (`listen_during_music`, on): your ways are heard over the music. Turn it
-  off on a device that hears its own music as words (no echo cancellation) – then the game is quiet.
-- **Layout** – `auto` (as the screen stands), `portrait` or `landscape`.
+## Without the control panel
+
+The settings are in `~/.config/mycroft/skills/ovos-skill-worm.emkay-voice/settings.json`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `speed` | `"normal"` | `"slow"`, `"normal"` or `"fast"`. Slow suits a device that is slow to hear what is said |
+| `pictures` | `true` | Show pictures on the screen |
+| `spoken_warnings` | `false` | Say where the apple is, and when the fence is near: for a device without a screen |
+| `music` | `true` | Background music from the [jam band](https://github.com/emkay-voice/ovos-skill-jamband) |
+| `music_volume` | `20` | How loud the music is, 5–100 |
+| `listen_during_music` | `true` | Play the music while you play; your ways are heard over it. Turn it off on a device that hears its own music as words, and the game is quiet |
+| `layout` | `"auto"` | `"auto"` (as the screen stands), `"portrait"` or `"landscape"` |
+
+For example, on a device without a screen:
+
+```json
+{
+  "speed": "slow",
+  "spoken_warnings": true
+}
+```
+
+OpenVoiceOS makes the file the first time the skill runs: add your lines inside its `{ }` and keep
+the rest. Changes work from the next game.
 
 ## For developers
 
